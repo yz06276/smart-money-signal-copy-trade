@@ -1,0 +1,10 @@
+{
+  "name": "smart-money-signal-copy-trade",
+  "description": "Smart Money Signal Copy Trade v1.0 — onchainos Agentic Wallet + Cost-Aware TP + Dev/Bundler Safety + Session Risk Control. Tracks smart money/KOL/whale buy signals and executes copy trades.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yz06276"
+  },
+  "license": "MIT",
+  "keywords": ["smart-money", "copy-trading", "whale-tracking", "solana", "onchainos"]
+}
